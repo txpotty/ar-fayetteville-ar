@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rodentsantsfayetteville.com/sitemap.xml
